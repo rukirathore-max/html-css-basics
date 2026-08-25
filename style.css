@@ -1,0 +1,36 @@
+body  {
+    background-color: rgb(8, 238, 46);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin :0%
+    
+
+
+    
+
+}
+table {
+    width: 700px; 
+    height: 800px;
+    color: #0528f1;
+    background-color: rgb(236, 235, 163);
+
+}
+td {
+    color: rgb(48, 2, 250);
+    text-align: center;
+    font-size: medium;
+    font-weight: 100;
+    font-style: bold;
+    
+    box-sizing: border-box;
+    padding: 20px;
+}
+tr{
+    background-origin: padding-box;
+    border-radius: 20px;
+    border-color: rgb(243, 9, 9);
+
+}
